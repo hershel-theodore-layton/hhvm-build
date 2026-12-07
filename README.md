@@ -1,5 +1,7 @@
 # hhvm-build
 
+> This repository has been superseded by [hhvm-build-sandbox](https://github.com/hershel-theodore-layton/hhvm-build-sandbox).
+
 _A shell script used to build the images at [HTL/hhvm](https://hub.docker.com/r/hersheltheodorelayton/hhvm-full)_
 
 
